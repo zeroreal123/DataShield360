@@ -1,0 +1,4501 @@
+[{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce3"
+  },
+  "idVenta": 1,
+  "fechaVenta": "2026-01-10",
+  "idCliente": 1,
+  "idSucursal": 1,
+  "observacion": "Documento actualizado para prueba CRUD"
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce4"
+  },
+  "idVenta": 2,
+  "fechaVenta": "2026-01-15",
+  "idCliente": 2,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce5"
+  },
+  "idVenta": 3,
+  "fechaVenta": "2026-02-05",
+  "idCliente": 3,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce6"
+  },
+  "idVenta": 4,
+  "fechaVenta": "2026-02-12",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce7"
+  },
+  "idVenta": 5,
+  "fechaVenta": "2026-03-01",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce8"
+  },
+  "idVenta": 6,
+  "fechaVenta": "2026-11-22",
+  "idCliente": 1,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ce9"
+  },
+  "idVenta": 7,
+  "fechaVenta": "2026-11-21",
+  "idCliente": 8,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cea"
+  },
+  "idVenta": 8,
+  "fechaVenta": "2026-11-20",
+  "idCliente": 15,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ceb"
+  },
+  "idVenta": 9,
+  "fechaVenta": "2026-11-19",
+  "idCliente": 22,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cec"
+  },
+  "idVenta": 10,
+  "fechaVenta": "2026-11-18",
+  "idCliente": 29,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2ced"
+  },
+  "idVenta": 11,
+  "fechaVenta": "2026-11-17",
+  "idCliente": 36,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cee"
+  },
+  "idVenta": 12,
+  "fechaVenta": "2026-11-16",
+  "idCliente": 43,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cef"
+  },
+  "idVenta": 13,
+  "fechaVenta": "2026-11-15",
+  "idCliente": 50,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf0"
+  },
+  "idVenta": 14,
+  "fechaVenta": "2026-11-14",
+  "idCliente": 57,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf1"
+  },
+  "idVenta": 15,
+  "fechaVenta": "2026-11-13",
+  "idCliente": 64,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf2"
+  },
+  "idVenta": 16,
+  "fechaVenta": "2026-11-12",
+  "idCliente": 71,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf3"
+  },
+  "idVenta": 17,
+  "fechaVenta": "2026-11-11",
+  "idCliente": 78,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf4"
+  },
+  "idVenta": 18,
+  "fechaVenta": "2026-11-10",
+  "idCliente": 85,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf5"
+  },
+  "idVenta": 19,
+  "fechaVenta": "2026-11-09",
+  "idCliente": 92,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf6"
+  },
+  "idVenta": 20,
+  "fechaVenta": "2026-11-08",
+  "idCliente": 99,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf7"
+  },
+  "idVenta": 21,
+  "fechaVenta": "2026-11-07",
+  "idCliente": 6,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf8"
+  },
+  "idVenta": 22,
+  "fechaVenta": "2026-11-06",
+  "idCliente": 13,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cf9"
+  },
+  "idVenta": 23,
+  "fechaVenta": "2026-11-05",
+  "idCliente": 20,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cfa"
+  },
+  "idVenta": 24,
+  "fechaVenta": "2026-11-04",
+  "idCliente": 27,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cfb"
+  },
+  "idVenta": 25,
+  "fechaVenta": "2026-11-03",
+  "idCliente": 34,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cfc"
+  },
+  "idVenta": 26,
+  "fechaVenta": "2026-11-02",
+  "idCliente": 41,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cfd"
+  },
+  "idVenta": 27,
+  "fechaVenta": "2026-11-01",
+  "idCliente": 48,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cfe"
+  },
+  "idVenta": 28,
+  "fechaVenta": "2026-10-31",
+  "idCliente": 55,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2cff"
+  },
+  "idVenta": 29,
+  "fechaVenta": "2026-10-30",
+  "idCliente": 62,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d00"
+  },
+  "idVenta": 30,
+  "fechaVenta": "2026-10-29",
+  "idCliente": 69,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d01"
+  },
+  "idVenta": 31,
+  "fechaVenta": "2026-10-28",
+  "idCliente": 76,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d02"
+  },
+  "idVenta": 32,
+  "fechaVenta": "2026-10-27",
+  "idCliente": 83,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d03"
+  },
+  "idVenta": 33,
+  "fechaVenta": "2026-10-26",
+  "idCliente": 90,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d04"
+  },
+  "idVenta": 34,
+  "fechaVenta": "2026-10-25",
+  "idCliente": 97,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d05"
+  },
+  "idVenta": 35,
+  "fechaVenta": "2026-10-24",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d06"
+  },
+  "idVenta": 36,
+  "fechaVenta": "2026-10-23",
+  "idCliente": 11,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d07"
+  },
+  "idVenta": 37,
+  "fechaVenta": "2026-10-22",
+  "idCliente": 18,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d08"
+  },
+  "idVenta": 38,
+  "fechaVenta": "2026-10-21",
+  "idCliente": 25,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d09"
+  },
+  "idVenta": 39,
+  "fechaVenta": "2026-10-20",
+  "idCliente": 32,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0a"
+  },
+  "idVenta": 40,
+  "fechaVenta": "2026-10-19",
+  "idCliente": 39,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0b"
+  },
+  "idVenta": 41,
+  "fechaVenta": "2026-10-18",
+  "idCliente": 46,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0c"
+  },
+  "idVenta": 42,
+  "fechaVenta": "2026-10-17",
+  "idCliente": 53,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0d"
+  },
+  "idVenta": 43,
+  "fechaVenta": "2026-10-16",
+  "idCliente": 60,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0e"
+  },
+  "idVenta": 44,
+  "fechaVenta": "2026-10-15",
+  "idCliente": 67,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d0f"
+  },
+  "idVenta": 45,
+  "fechaVenta": "2026-10-14",
+  "idCliente": 74,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d10"
+  },
+  "idVenta": 46,
+  "fechaVenta": "2026-10-13",
+  "idCliente": 81,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d11"
+  },
+  "idVenta": 47,
+  "fechaVenta": "2026-10-12",
+  "idCliente": 88,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d12"
+  },
+  "idVenta": 48,
+  "fechaVenta": "2026-10-11",
+  "idCliente": 95,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d13"
+  },
+  "idVenta": 49,
+  "fechaVenta": "2026-10-10",
+  "idCliente": 2,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d14"
+  },
+  "idVenta": 50,
+  "fechaVenta": "2026-10-09",
+  "idCliente": 9,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d15"
+  },
+  "idVenta": 51,
+  "fechaVenta": "2026-10-08",
+  "idCliente": 16,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d16"
+  },
+  "idVenta": 52,
+  "fechaVenta": "2026-10-07",
+  "idCliente": 23,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d17"
+  },
+  "idVenta": 53,
+  "fechaVenta": "2026-10-06",
+  "idCliente": 30,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d18"
+  },
+  "idVenta": 54,
+  "fechaVenta": "2026-10-05",
+  "idCliente": 37,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d19"
+  },
+  "idVenta": 55,
+  "fechaVenta": "2026-10-04",
+  "idCliente": 44,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1a"
+  },
+  "idVenta": 56,
+  "fechaVenta": "2026-10-03",
+  "idCliente": 51,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1b"
+  },
+  "idVenta": 57,
+  "fechaVenta": "2026-10-02",
+  "idCliente": 58,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1c"
+  },
+  "idVenta": 58,
+  "fechaVenta": "2026-10-01",
+  "idCliente": 65,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1d"
+  },
+  "idVenta": 59,
+  "fechaVenta": "2026-09-30",
+  "idCliente": 72,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1e"
+  },
+  "idVenta": 60,
+  "fechaVenta": "2026-09-29",
+  "idCliente": 79,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d1f"
+  },
+  "idVenta": 61,
+  "fechaVenta": "2026-09-28",
+  "idCliente": 86,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d20"
+  },
+  "idVenta": 62,
+  "fechaVenta": "2026-09-27",
+  "idCliente": 93,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d21"
+  },
+  "idVenta": 63,
+  "fechaVenta": "2026-09-26",
+  "idCliente": 100,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d22"
+  },
+  "idVenta": 64,
+  "fechaVenta": "2026-09-25",
+  "idCliente": 7,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d23"
+  },
+  "idVenta": 65,
+  "fechaVenta": "2026-09-24",
+  "idCliente": 14,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d24"
+  },
+  "idVenta": 66,
+  "fechaVenta": "2026-09-23",
+  "idCliente": 21,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d25"
+  },
+  "idVenta": 67,
+  "fechaVenta": "2026-09-22",
+  "idCliente": 28,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d26"
+  },
+  "idVenta": 68,
+  "fechaVenta": "2026-09-21",
+  "idCliente": 35,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d27"
+  },
+  "idVenta": 69,
+  "fechaVenta": "2026-09-20",
+  "idCliente": 42,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d28"
+  },
+  "idVenta": 70,
+  "fechaVenta": "2026-09-19",
+  "idCliente": 49,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d29"
+  },
+  "idVenta": 71,
+  "fechaVenta": "2026-09-18",
+  "idCliente": 56,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2a"
+  },
+  "idVenta": 72,
+  "fechaVenta": "2026-09-17",
+  "idCliente": 63,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2b"
+  },
+  "idVenta": 73,
+  "fechaVenta": "2026-09-16",
+  "idCliente": 70,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2c"
+  },
+  "idVenta": 74,
+  "fechaVenta": "2026-09-15",
+  "idCliente": 77,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2d"
+  },
+  "idVenta": 75,
+  "fechaVenta": "2026-09-14",
+  "idCliente": 84,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2e"
+  },
+  "idVenta": 76,
+  "fechaVenta": "2026-09-13",
+  "idCliente": 91,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d2f"
+  },
+  "idVenta": 77,
+  "fechaVenta": "2026-09-12",
+  "idCliente": 98,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d30"
+  },
+  "idVenta": 78,
+  "fechaVenta": "2026-09-11",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d31"
+  },
+  "idVenta": 79,
+  "fechaVenta": "2026-09-10",
+  "idCliente": 12,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d32"
+  },
+  "idVenta": 80,
+  "fechaVenta": "2026-09-09",
+  "idCliente": 19,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d33"
+  },
+  "idVenta": 81,
+  "fechaVenta": "2026-09-08",
+  "idCliente": 26,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d34"
+  },
+  "idVenta": 82,
+  "fechaVenta": "2026-09-07",
+  "idCliente": 33,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d35"
+  },
+  "idVenta": 83,
+  "fechaVenta": "2026-09-06",
+  "idCliente": 40,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d36"
+  },
+  "idVenta": 84,
+  "fechaVenta": "2026-09-05",
+  "idCliente": 47,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d37"
+  },
+  "idVenta": 85,
+  "fechaVenta": "2026-09-04",
+  "idCliente": 54,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d38"
+  },
+  "idVenta": 86,
+  "fechaVenta": "2026-09-03",
+  "idCliente": 61,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d39"
+  },
+  "idVenta": 87,
+  "fechaVenta": "2026-09-02",
+  "idCliente": 68,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3a"
+  },
+  "idVenta": 88,
+  "fechaVenta": "2026-09-01",
+  "idCliente": 75,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3b"
+  },
+  "idVenta": 89,
+  "fechaVenta": "2026-08-31",
+  "idCliente": 82,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3c"
+  },
+  "idVenta": 90,
+  "fechaVenta": "2026-08-30",
+  "idCliente": 89,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3d"
+  },
+  "idVenta": 91,
+  "fechaVenta": "2026-08-29",
+  "idCliente": 96,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3e"
+  },
+  "idVenta": 92,
+  "fechaVenta": "2026-08-28",
+  "idCliente": 3,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d3f"
+  },
+  "idVenta": 93,
+  "fechaVenta": "2026-08-27",
+  "idCliente": 10,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d40"
+  },
+  "idVenta": 94,
+  "fechaVenta": "2026-08-26",
+  "idCliente": 17,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d41"
+  },
+  "idVenta": 95,
+  "fechaVenta": "2026-08-25",
+  "idCliente": 24,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d42"
+  },
+  "idVenta": 96,
+  "fechaVenta": "2026-08-24",
+  "idCliente": 31,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d43"
+  },
+  "idVenta": 97,
+  "fechaVenta": "2026-08-23",
+  "idCliente": 38,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d44"
+  },
+  "idVenta": 98,
+  "fechaVenta": "2026-08-22",
+  "idCliente": 45,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d45"
+  },
+  "idVenta": 99,
+  "fechaVenta": "2026-08-21",
+  "idCliente": 52,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0dde35ab04c6e9260c2d46"
+  },
+  "idVenta": 100,
+  "fechaVenta": "2026-08-20",
+  "idCliente": 59,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d47"
+  },
+  "idVenta": 101,
+  "fechaVenta": "2026-08-19",
+  "idCliente": 66,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d48"
+  },
+  "idVenta": 102,
+  "fechaVenta": "2026-08-18",
+  "idCliente": 73,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d49"
+  },
+  "idVenta": 103,
+  "fechaVenta": "2026-08-17",
+  "idCliente": 80,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4a"
+  },
+  "idVenta": 104,
+  "fechaVenta": "2026-08-16",
+  "idCliente": 87,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4b"
+  },
+  "idVenta": 105,
+  "fechaVenta": "2026-08-15",
+  "idCliente": 94,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4c"
+  },
+  "idVenta": 106,
+  "fechaVenta": "2026-08-14",
+  "idCliente": 1,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4d"
+  },
+  "idVenta": 107,
+  "fechaVenta": "2026-08-13",
+  "idCliente": 8,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4e"
+  },
+  "idVenta": 108,
+  "fechaVenta": "2026-08-12",
+  "idCliente": 15,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d4f"
+  },
+  "idVenta": 109,
+  "fechaVenta": "2026-08-11",
+  "idCliente": 22,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d50"
+  },
+  "idVenta": 110,
+  "fechaVenta": "2026-08-10",
+  "idCliente": 29,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d51"
+  },
+  "idVenta": 111,
+  "fechaVenta": "2026-08-09",
+  "idCliente": 36,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d52"
+  },
+  "idVenta": 112,
+  "fechaVenta": "2026-08-08",
+  "idCliente": 43,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d53"
+  },
+  "idVenta": 113,
+  "fechaVenta": "2026-08-07",
+  "idCliente": 50,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d54"
+  },
+  "idVenta": 114,
+  "fechaVenta": "2026-08-06",
+  "idCliente": 57,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d55"
+  },
+  "idVenta": 115,
+  "fechaVenta": "2026-08-05",
+  "idCliente": 64,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d56"
+  },
+  "idVenta": 116,
+  "fechaVenta": "2026-08-04",
+  "idCliente": 71,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d57"
+  },
+  "idVenta": 117,
+  "fechaVenta": "2026-08-03",
+  "idCliente": 78,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d58"
+  },
+  "idVenta": 118,
+  "fechaVenta": "2026-08-02",
+  "idCliente": 85,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d59"
+  },
+  "idVenta": 119,
+  "fechaVenta": "2026-08-01",
+  "idCliente": 92,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5a"
+  },
+  "idVenta": 120,
+  "fechaVenta": "2026-07-31",
+  "idCliente": 99,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5b"
+  },
+  "idVenta": 121,
+  "fechaVenta": "2026-07-30",
+  "idCliente": 6,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5c"
+  },
+  "idVenta": 122,
+  "fechaVenta": "2026-07-29",
+  "idCliente": 13,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5d"
+  },
+  "idVenta": 123,
+  "fechaVenta": "2026-07-28",
+  "idCliente": 20,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5e"
+  },
+  "idVenta": 124,
+  "fechaVenta": "2026-07-27",
+  "idCliente": 27,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d5f"
+  },
+  "idVenta": 125,
+  "fechaVenta": "2026-07-26",
+  "idCliente": 34,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d60"
+  },
+  "idVenta": 126,
+  "fechaVenta": "2026-07-25",
+  "idCliente": 41,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d61"
+  },
+  "idVenta": 127,
+  "fechaVenta": "2026-07-24",
+  "idCliente": 48,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d62"
+  },
+  "idVenta": 128,
+  "fechaVenta": "2026-07-23",
+  "idCliente": 55,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d63"
+  },
+  "idVenta": 129,
+  "fechaVenta": "2026-07-22",
+  "idCliente": 62,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d64"
+  },
+  "idVenta": 130,
+  "fechaVenta": "2026-07-21",
+  "idCliente": 69,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d65"
+  },
+  "idVenta": 131,
+  "fechaVenta": "2026-07-20",
+  "idCliente": 76,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d66"
+  },
+  "idVenta": 132,
+  "fechaVenta": "2026-07-19",
+  "idCliente": 83,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d67"
+  },
+  "idVenta": 133,
+  "fechaVenta": "2026-07-18",
+  "idCliente": 90,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d68"
+  },
+  "idVenta": 134,
+  "fechaVenta": "2026-07-17",
+  "idCliente": 97,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d69"
+  },
+  "idVenta": 135,
+  "fechaVenta": "2026-07-16",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6a"
+  },
+  "idVenta": 136,
+  "fechaVenta": "2026-07-15",
+  "idCliente": 11,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6b"
+  },
+  "idVenta": 137,
+  "fechaVenta": "2026-07-14",
+  "idCliente": 18,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6c"
+  },
+  "idVenta": 138,
+  "fechaVenta": "2026-07-13",
+  "idCliente": 25,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6d"
+  },
+  "idVenta": 139,
+  "fechaVenta": "2026-07-12",
+  "idCliente": 32,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6e"
+  },
+  "idVenta": 140,
+  "fechaVenta": "2026-07-11",
+  "idCliente": 39,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d6f"
+  },
+  "idVenta": 141,
+  "fechaVenta": "2026-07-10",
+  "idCliente": 46,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d70"
+  },
+  "idVenta": 142,
+  "fechaVenta": "2026-07-09",
+  "idCliente": 53,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d71"
+  },
+  "idVenta": 143,
+  "fechaVenta": "2026-07-08",
+  "idCliente": 60,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d72"
+  },
+  "idVenta": 144,
+  "fechaVenta": "2026-07-07",
+  "idCliente": 67,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d73"
+  },
+  "idVenta": 145,
+  "fechaVenta": "2026-07-06",
+  "idCliente": 74,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d74"
+  },
+  "idVenta": 146,
+  "fechaVenta": "2026-07-05",
+  "idCliente": 81,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d75"
+  },
+  "idVenta": 147,
+  "fechaVenta": "2026-07-04",
+  "idCliente": 88,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d76"
+  },
+  "idVenta": 148,
+  "fechaVenta": "2026-07-03",
+  "idCliente": 95,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d77"
+  },
+  "idVenta": 149,
+  "fechaVenta": "2026-07-02",
+  "idCliente": 2,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d78"
+  },
+  "idVenta": 150,
+  "fechaVenta": "2026-07-01",
+  "idCliente": 9,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d79"
+  },
+  "idVenta": 151,
+  "fechaVenta": "2026-06-30",
+  "idCliente": 16,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7a"
+  },
+  "idVenta": 152,
+  "fechaVenta": "2026-06-29",
+  "idCliente": 23,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7b"
+  },
+  "idVenta": 153,
+  "fechaVenta": "2026-06-28",
+  "idCliente": 30,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7c"
+  },
+  "idVenta": 154,
+  "fechaVenta": "2026-06-27",
+  "idCliente": 37,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7d"
+  },
+  "idVenta": 155,
+  "fechaVenta": "2026-06-26",
+  "idCliente": 44,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7e"
+  },
+  "idVenta": 156,
+  "fechaVenta": "2026-06-25",
+  "idCliente": 51,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d7f"
+  },
+  "idVenta": 157,
+  "fechaVenta": "2026-06-24",
+  "idCliente": 58,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d80"
+  },
+  "idVenta": 158,
+  "fechaVenta": "2026-06-23",
+  "idCliente": 65,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d81"
+  },
+  "idVenta": 159,
+  "fechaVenta": "2026-06-22",
+  "idCliente": 72,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d82"
+  },
+  "idVenta": 160,
+  "fechaVenta": "2026-06-21",
+  "idCliente": 79,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d83"
+  },
+  "idVenta": 161,
+  "fechaVenta": "2026-06-20",
+  "idCliente": 86,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d84"
+  },
+  "idVenta": 162,
+  "fechaVenta": "2026-06-19",
+  "idCliente": 93,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d85"
+  },
+  "idVenta": 163,
+  "fechaVenta": "2026-06-18",
+  "idCliente": 100,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d86"
+  },
+  "idVenta": 164,
+  "fechaVenta": "2026-06-17",
+  "idCliente": 7,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d87"
+  },
+  "idVenta": 165,
+  "fechaVenta": "2026-06-16",
+  "idCliente": 14,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d88"
+  },
+  "idVenta": 166,
+  "fechaVenta": "2026-06-15",
+  "idCliente": 21,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d89"
+  },
+  "idVenta": 167,
+  "fechaVenta": "2026-06-14",
+  "idCliente": 28,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8a"
+  },
+  "idVenta": 168,
+  "fechaVenta": "2026-06-13",
+  "idCliente": 35,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8b"
+  },
+  "idVenta": 169,
+  "fechaVenta": "2026-06-12",
+  "idCliente": 42,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8c"
+  },
+  "idVenta": 170,
+  "fechaVenta": "2026-06-11",
+  "idCliente": 49,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8d"
+  },
+  "idVenta": 171,
+  "fechaVenta": "2026-06-10",
+  "idCliente": 56,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8e"
+  },
+  "idVenta": 172,
+  "fechaVenta": "2026-06-09",
+  "idCliente": 63,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d8f"
+  },
+  "idVenta": 173,
+  "fechaVenta": "2026-06-08",
+  "idCliente": 70,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d90"
+  },
+  "idVenta": 174,
+  "fechaVenta": "2026-06-07",
+  "idCliente": 77,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d91"
+  },
+  "idVenta": 175,
+  "fechaVenta": "2026-06-06",
+  "idCliente": 84,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d92"
+  },
+  "idVenta": 176,
+  "fechaVenta": "2026-06-05",
+  "idCliente": 91,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d93"
+  },
+  "idVenta": 177,
+  "fechaVenta": "2026-06-04",
+  "idCliente": 98,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d94"
+  },
+  "idVenta": 178,
+  "fechaVenta": "2026-06-03",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d95"
+  },
+  "idVenta": 179,
+  "fechaVenta": "2026-06-02",
+  "idCliente": 12,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d96"
+  },
+  "idVenta": 180,
+  "fechaVenta": "2026-06-01",
+  "idCliente": 19,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d97"
+  },
+  "idVenta": 181,
+  "fechaVenta": "2026-05-31",
+  "idCliente": 26,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d98"
+  },
+  "idVenta": 182,
+  "fechaVenta": "2026-05-30",
+  "idCliente": 33,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d99"
+  },
+  "idVenta": 183,
+  "fechaVenta": "2026-05-29",
+  "idCliente": 40,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9a"
+  },
+  "idVenta": 184,
+  "fechaVenta": "2026-05-28",
+  "idCliente": 47,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9b"
+  },
+  "idVenta": 185,
+  "fechaVenta": "2026-05-27",
+  "idCliente": 54,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9c"
+  },
+  "idVenta": 186,
+  "fechaVenta": "2026-05-26",
+  "idCliente": 61,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9d"
+  },
+  "idVenta": 187,
+  "fechaVenta": "2026-05-25",
+  "idCliente": 68,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9e"
+  },
+  "idVenta": 188,
+  "fechaVenta": "2026-05-24",
+  "idCliente": 75,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2d9f"
+  },
+  "idVenta": 189,
+  "fechaVenta": "2026-05-23",
+  "idCliente": 82,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da0"
+  },
+  "idVenta": 190,
+  "fechaVenta": "2026-05-22",
+  "idCliente": 89,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da1"
+  },
+  "idVenta": 191,
+  "fechaVenta": "2026-05-21",
+  "idCliente": 96,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da2"
+  },
+  "idVenta": 192,
+  "fechaVenta": "2026-05-20",
+  "idCliente": 3,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da3"
+  },
+  "idVenta": 193,
+  "fechaVenta": "2026-05-19",
+  "idCliente": 10,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da4"
+  },
+  "idVenta": 194,
+  "fechaVenta": "2026-05-18",
+  "idCliente": 17,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da5"
+  },
+  "idVenta": 195,
+  "fechaVenta": "2026-05-17",
+  "idCliente": 24,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da6"
+  },
+  "idVenta": 196,
+  "fechaVenta": "2026-05-16",
+  "idCliente": 31,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da7"
+  },
+  "idVenta": 197,
+  "fechaVenta": "2026-05-15",
+  "idCliente": 38,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da8"
+  },
+  "idVenta": 198,
+  "fechaVenta": "2026-05-14",
+  "idCliente": 45,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2da9"
+  },
+  "idVenta": 199,
+  "fechaVenta": "2026-05-13",
+  "idCliente": 52,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2daa"
+  },
+  "idVenta": 200,
+  "fechaVenta": "2026-05-12",
+  "idCliente": 59,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dab"
+  },
+  "idVenta": 201,
+  "fechaVenta": "2026-05-11",
+  "idCliente": 66,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dac"
+  },
+  "idVenta": 202,
+  "fechaVenta": "2026-05-10",
+  "idCliente": 73,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dad"
+  },
+  "idVenta": 203,
+  "fechaVenta": "2026-05-09",
+  "idCliente": 80,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dae"
+  },
+  "idVenta": 204,
+  "fechaVenta": "2026-05-08",
+  "idCliente": 87,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2daf"
+  },
+  "idVenta": 205,
+  "fechaVenta": "2026-05-07",
+  "idCliente": 94,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db0"
+  },
+  "idVenta": 206,
+  "fechaVenta": "2026-05-06",
+  "idCliente": 1,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db1"
+  },
+  "idVenta": 207,
+  "fechaVenta": "2026-05-05",
+  "idCliente": 8,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db2"
+  },
+  "idVenta": 208,
+  "fechaVenta": "2026-05-04",
+  "idCliente": 15,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db3"
+  },
+  "idVenta": 209,
+  "fechaVenta": "2026-05-03",
+  "idCliente": 22,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db4"
+  },
+  "idVenta": 210,
+  "fechaVenta": "2026-05-02",
+  "idCliente": 29,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db5"
+  },
+  "idVenta": 211,
+  "fechaVenta": "2026-05-01",
+  "idCliente": 36,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db6"
+  },
+  "idVenta": 212,
+  "fechaVenta": "2026-04-30",
+  "idCliente": 43,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db7"
+  },
+  "idVenta": 213,
+  "fechaVenta": "2026-04-29",
+  "idCliente": 50,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db8"
+  },
+  "idVenta": 214,
+  "fechaVenta": "2026-04-28",
+  "idCliente": 57,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2db9"
+  },
+  "idVenta": 215,
+  "fechaVenta": "2026-04-27",
+  "idCliente": 64,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dba"
+  },
+  "idVenta": 216,
+  "fechaVenta": "2026-04-26",
+  "idCliente": 71,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dbb"
+  },
+  "idVenta": 217,
+  "fechaVenta": "2026-04-25",
+  "idCliente": 78,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dbc"
+  },
+  "idVenta": 218,
+  "fechaVenta": "2026-04-24",
+  "idCliente": 85,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dbd"
+  },
+  "idVenta": 219,
+  "fechaVenta": "2026-04-23",
+  "idCliente": 92,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dbe"
+  },
+  "idVenta": 220,
+  "fechaVenta": "2026-04-22",
+  "idCliente": 99,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dbf"
+  },
+  "idVenta": 221,
+  "fechaVenta": "2026-04-21",
+  "idCliente": 6,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc0"
+  },
+  "idVenta": 222,
+  "fechaVenta": "2026-04-20",
+  "idCliente": 13,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc1"
+  },
+  "idVenta": 223,
+  "fechaVenta": "2026-04-19",
+  "idCliente": 20,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc2"
+  },
+  "idVenta": 224,
+  "fechaVenta": "2026-04-18",
+  "idCliente": 27,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc3"
+  },
+  "idVenta": 225,
+  "fechaVenta": "2026-04-17",
+  "idCliente": 34,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc4"
+  },
+  "idVenta": 226,
+  "fechaVenta": "2026-04-16",
+  "idCliente": 41,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc5"
+  },
+  "idVenta": 227,
+  "fechaVenta": "2026-04-15",
+  "idCliente": 48,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc6"
+  },
+  "idVenta": 228,
+  "fechaVenta": "2026-04-14",
+  "idCliente": 55,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc7"
+  },
+  "idVenta": 229,
+  "fechaVenta": "2026-04-13",
+  "idCliente": 62,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc8"
+  },
+  "idVenta": 230,
+  "fechaVenta": "2026-04-12",
+  "idCliente": 69,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dc9"
+  },
+  "idVenta": 231,
+  "fechaVenta": "2026-04-11",
+  "idCliente": 76,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dca"
+  },
+  "idVenta": 232,
+  "fechaVenta": "2026-04-10",
+  "idCliente": 83,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dcb"
+  },
+  "idVenta": 233,
+  "fechaVenta": "2026-04-09",
+  "idCliente": 90,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dcc"
+  },
+  "idVenta": 234,
+  "fechaVenta": "2026-04-08",
+  "idCliente": 97,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dcd"
+  },
+  "idVenta": 235,
+  "fechaVenta": "2026-04-07",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dce"
+  },
+  "idVenta": 236,
+  "fechaVenta": "2026-04-06",
+  "idCliente": 11,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dcf"
+  },
+  "idVenta": 237,
+  "fechaVenta": "2026-04-05",
+  "idCliente": 18,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd0"
+  },
+  "idVenta": 238,
+  "fechaVenta": "2026-04-04",
+  "idCliente": 25,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd1"
+  },
+  "idVenta": 239,
+  "fechaVenta": "2026-04-03",
+  "idCliente": 32,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd2"
+  },
+  "idVenta": 240,
+  "fechaVenta": "2026-04-02",
+  "idCliente": 39,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd3"
+  },
+  "idVenta": 241,
+  "fechaVenta": "2026-04-01",
+  "idCliente": 46,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd4"
+  },
+  "idVenta": 242,
+  "fechaVenta": "2026-03-31",
+  "idCliente": 53,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd5"
+  },
+  "idVenta": 243,
+  "fechaVenta": "2026-03-30",
+  "idCliente": 60,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd6"
+  },
+  "idVenta": 244,
+  "fechaVenta": "2026-03-29",
+  "idCliente": 67,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd7"
+  },
+  "idVenta": 245,
+  "fechaVenta": "2026-03-28",
+  "idCliente": 74,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd8"
+  },
+  "idVenta": 246,
+  "fechaVenta": "2026-03-27",
+  "idCliente": 81,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dd9"
+  },
+  "idVenta": 247,
+  "fechaVenta": "2026-03-26",
+  "idCliente": 88,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dda"
+  },
+  "idVenta": 248,
+  "fechaVenta": "2026-03-25",
+  "idCliente": 95,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ddb"
+  },
+  "idVenta": 249,
+  "fechaVenta": "2026-03-24",
+  "idCliente": 2,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ddc"
+  },
+  "idVenta": 250,
+  "fechaVenta": "2026-03-23",
+  "idCliente": 9,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ddd"
+  },
+  "idVenta": 251,
+  "fechaVenta": "2026-03-22",
+  "idCliente": 16,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dde"
+  },
+  "idVenta": 252,
+  "fechaVenta": "2026-03-21",
+  "idCliente": 23,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ddf"
+  },
+  "idVenta": 253,
+  "fechaVenta": "2026-03-20",
+  "idCliente": 30,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de0"
+  },
+  "idVenta": 254,
+  "fechaVenta": "2026-03-19",
+  "idCliente": 37,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de1"
+  },
+  "idVenta": 255,
+  "fechaVenta": "2026-03-18",
+  "idCliente": 44,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de2"
+  },
+  "idVenta": 256,
+  "fechaVenta": "2026-03-17",
+  "idCliente": 51,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de3"
+  },
+  "idVenta": 257,
+  "fechaVenta": "2026-03-16",
+  "idCliente": 58,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de4"
+  },
+  "idVenta": 258,
+  "fechaVenta": "2026-03-15",
+  "idCliente": 65,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de5"
+  },
+  "idVenta": 259,
+  "fechaVenta": "2026-03-14",
+  "idCliente": 72,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de6"
+  },
+  "idVenta": 260,
+  "fechaVenta": "2026-03-13",
+  "idCliente": 79,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de7"
+  },
+  "idVenta": 261,
+  "fechaVenta": "2026-03-12",
+  "idCliente": 86,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de8"
+  },
+  "idVenta": 262,
+  "fechaVenta": "2026-03-11",
+  "idCliente": 93,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2de9"
+  },
+  "idVenta": 263,
+  "fechaVenta": "2026-03-10",
+  "idCliente": 100,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dea"
+  },
+  "idVenta": 264,
+  "fechaVenta": "2026-03-09",
+  "idCliente": 7,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2deb"
+  },
+  "idVenta": 265,
+  "fechaVenta": "2026-03-08",
+  "idCliente": 14,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dec"
+  },
+  "idVenta": 266,
+  "fechaVenta": "2026-03-07",
+  "idCliente": 21,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ded"
+  },
+  "idVenta": 267,
+  "fechaVenta": "2026-03-06",
+  "idCliente": 28,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dee"
+  },
+  "idVenta": 268,
+  "fechaVenta": "2026-03-05",
+  "idCliente": 35,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2def"
+  },
+  "idVenta": 269,
+  "fechaVenta": "2026-03-04",
+  "idCliente": 42,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df0"
+  },
+  "idVenta": 270,
+  "fechaVenta": "2026-03-03",
+  "idCliente": 49,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df1"
+  },
+  "idVenta": 271,
+  "fechaVenta": "2026-03-02",
+  "idCliente": 56,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df2"
+  },
+  "idVenta": 272,
+  "fechaVenta": "2026-03-01",
+  "idCliente": 63,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df3"
+  },
+  "idVenta": 273,
+  "fechaVenta": "2026-02-28",
+  "idCliente": 70,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df4"
+  },
+  "idVenta": 274,
+  "fechaVenta": "2026-02-27",
+  "idCliente": 77,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df5"
+  },
+  "idVenta": 275,
+  "fechaVenta": "2026-02-26",
+  "idCliente": 84,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df6"
+  },
+  "idVenta": 276,
+  "fechaVenta": "2026-02-25",
+  "idCliente": 91,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df7"
+  },
+  "idVenta": 277,
+  "fechaVenta": "2026-02-24",
+  "idCliente": 98,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df8"
+  },
+  "idVenta": 278,
+  "fechaVenta": "2026-02-23",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2df9"
+  },
+  "idVenta": 279,
+  "fechaVenta": "2026-02-22",
+  "idCliente": 12,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dfa"
+  },
+  "idVenta": 280,
+  "fechaVenta": "2026-02-21",
+  "idCliente": 19,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dfb"
+  },
+  "idVenta": 281,
+  "fechaVenta": "2026-02-20",
+  "idCliente": 26,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dfc"
+  },
+  "idVenta": 282,
+  "fechaVenta": "2026-02-19",
+  "idCliente": 33,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dfd"
+  },
+  "idVenta": 283,
+  "fechaVenta": "2026-02-18",
+  "idCliente": 40,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dfe"
+  },
+  "idVenta": 284,
+  "fechaVenta": "2026-02-17",
+  "idCliente": 47,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2dff"
+  },
+  "idVenta": 285,
+  "fechaVenta": "2026-02-16",
+  "idCliente": 54,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e00"
+  },
+  "idVenta": 286,
+  "fechaVenta": "2026-02-15",
+  "idCliente": 61,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e01"
+  },
+  "idVenta": 287,
+  "fechaVenta": "2026-02-14",
+  "idCliente": 68,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e02"
+  },
+  "idVenta": 288,
+  "fechaVenta": "2026-02-13",
+  "idCliente": 75,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e03"
+  },
+  "idVenta": 289,
+  "fechaVenta": "2026-02-12",
+  "idCliente": 82,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e04"
+  },
+  "idVenta": 290,
+  "fechaVenta": "2026-02-11",
+  "idCliente": 89,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e05"
+  },
+  "idVenta": 291,
+  "fechaVenta": "2026-02-10",
+  "idCliente": 96,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e06"
+  },
+  "idVenta": 292,
+  "fechaVenta": "2026-02-09",
+  "idCliente": 3,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e07"
+  },
+  "idVenta": 293,
+  "fechaVenta": "2026-02-08",
+  "idCliente": 10,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e08"
+  },
+  "idVenta": 294,
+  "fechaVenta": "2026-02-07",
+  "idCliente": 17,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e09"
+  },
+  "idVenta": 295,
+  "fechaVenta": "2026-02-06",
+  "idCliente": 24,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0a"
+  },
+  "idVenta": 296,
+  "fechaVenta": "2026-02-05",
+  "idCliente": 31,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0b"
+  },
+  "idVenta": 297,
+  "fechaVenta": "2026-02-04",
+  "idCliente": 38,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0c"
+  },
+  "idVenta": 298,
+  "fechaVenta": "2026-02-03",
+  "idCliente": 45,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0d"
+  },
+  "idVenta": 299,
+  "fechaVenta": "2026-02-02",
+  "idCliente": 52,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0e"
+  },
+  "idVenta": 300,
+  "fechaVenta": "2026-02-01",
+  "idCliente": 59,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e0f"
+  },
+  "idVenta": 301,
+  "fechaVenta": "2026-01-31",
+  "idCliente": 66,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e10"
+  },
+  "idVenta": 302,
+  "fechaVenta": "2026-01-30",
+  "idCliente": 73,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e11"
+  },
+  "idVenta": 303,
+  "fechaVenta": "2026-01-29",
+  "idCliente": 80,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e12"
+  },
+  "idVenta": 304,
+  "fechaVenta": "2026-01-28",
+  "idCliente": 87,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e13"
+  },
+  "idVenta": 305,
+  "fechaVenta": "2026-01-27",
+  "idCliente": 94,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e14"
+  },
+  "idVenta": 306,
+  "fechaVenta": "2026-11-22",
+  "idCliente": 1,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e15"
+  },
+  "idVenta": 307,
+  "fechaVenta": "2026-11-21",
+  "idCliente": 8,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e16"
+  },
+  "idVenta": 308,
+  "fechaVenta": "2026-11-20",
+  "idCliente": 15,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e17"
+  },
+  "idVenta": 309,
+  "fechaVenta": "2026-11-19",
+  "idCliente": 22,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e18"
+  },
+  "idVenta": 310,
+  "fechaVenta": "2026-11-18",
+  "idCliente": 29,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e19"
+  },
+  "idVenta": 311,
+  "fechaVenta": "2026-11-17",
+  "idCliente": 36,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1a"
+  },
+  "idVenta": 312,
+  "fechaVenta": "2026-11-16",
+  "idCliente": 43,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1b"
+  },
+  "idVenta": 313,
+  "fechaVenta": "2026-11-15",
+  "idCliente": 50,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1c"
+  },
+  "idVenta": 314,
+  "fechaVenta": "2026-11-14",
+  "idCliente": 57,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1d"
+  },
+  "idVenta": 315,
+  "fechaVenta": "2026-11-13",
+  "idCliente": 64,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1e"
+  },
+  "idVenta": 316,
+  "fechaVenta": "2026-11-12",
+  "idCliente": 71,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e1f"
+  },
+  "idVenta": 317,
+  "fechaVenta": "2026-11-11",
+  "idCliente": 78,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e20"
+  },
+  "idVenta": 318,
+  "fechaVenta": "2026-11-10",
+  "idCliente": 85,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e21"
+  },
+  "idVenta": 319,
+  "fechaVenta": "2026-11-09",
+  "idCliente": 92,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e22"
+  },
+  "idVenta": 320,
+  "fechaVenta": "2026-11-08",
+  "idCliente": 99,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e23"
+  },
+  "idVenta": 321,
+  "fechaVenta": "2026-11-07",
+  "idCliente": 6,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e24"
+  },
+  "idVenta": 322,
+  "fechaVenta": "2026-11-06",
+  "idCliente": 13,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e25"
+  },
+  "idVenta": 323,
+  "fechaVenta": "2026-11-05",
+  "idCliente": 20,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e26"
+  },
+  "idVenta": 324,
+  "fechaVenta": "2026-11-04",
+  "idCliente": 27,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e27"
+  },
+  "idVenta": 325,
+  "fechaVenta": "2026-11-03",
+  "idCliente": 34,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e28"
+  },
+  "idVenta": 326,
+  "fechaVenta": "2026-11-02",
+  "idCliente": 41,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e29"
+  },
+  "idVenta": 327,
+  "fechaVenta": "2026-11-01",
+  "idCliente": 48,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2a"
+  },
+  "idVenta": 328,
+  "fechaVenta": "2026-10-31",
+  "idCliente": 55,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2b"
+  },
+  "idVenta": 329,
+  "fechaVenta": "2026-10-30",
+  "idCliente": 62,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2c"
+  },
+  "idVenta": 330,
+  "fechaVenta": "2026-10-29",
+  "idCliente": 69,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2d"
+  },
+  "idVenta": 331,
+  "fechaVenta": "2026-10-28",
+  "idCliente": 76,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2e"
+  },
+  "idVenta": 332,
+  "fechaVenta": "2026-10-27",
+  "idCliente": 83,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e2f"
+  },
+  "idVenta": 333,
+  "fechaVenta": "2026-10-26",
+  "idCliente": 90,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e30"
+  },
+  "idVenta": 334,
+  "fechaVenta": "2026-10-25",
+  "idCliente": 97,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e31"
+  },
+  "idVenta": 335,
+  "fechaVenta": "2026-10-24",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e32"
+  },
+  "idVenta": 336,
+  "fechaVenta": "2026-10-23",
+  "idCliente": 11,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e33"
+  },
+  "idVenta": 337,
+  "fechaVenta": "2026-10-22",
+  "idCliente": 18,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e34"
+  },
+  "idVenta": 338,
+  "fechaVenta": "2026-10-21",
+  "idCliente": 25,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e35"
+  },
+  "idVenta": 339,
+  "fechaVenta": "2026-10-20",
+  "idCliente": 32,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e36"
+  },
+  "idVenta": 340,
+  "fechaVenta": "2026-10-19",
+  "idCliente": 39,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e37"
+  },
+  "idVenta": 341,
+  "fechaVenta": "2026-10-18",
+  "idCliente": 46,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e38"
+  },
+  "idVenta": 342,
+  "fechaVenta": "2026-10-17",
+  "idCliente": 53,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e39"
+  },
+  "idVenta": 343,
+  "fechaVenta": "2026-10-16",
+  "idCliente": 60,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3a"
+  },
+  "idVenta": 344,
+  "fechaVenta": "2026-10-15",
+  "idCliente": 67,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3b"
+  },
+  "idVenta": 345,
+  "fechaVenta": "2026-10-14",
+  "idCliente": 74,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3c"
+  },
+  "idVenta": 346,
+  "fechaVenta": "2026-10-13",
+  "idCliente": 81,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3d"
+  },
+  "idVenta": 347,
+  "fechaVenta": "2026-10-12",
+  "idCliente": 88,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3e"
+  },
+  "idVenta": 348,
+  "fechaVenta": "2026-10-11",
+  "idCliente": 95,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e3f"
+  },
+  "idVenta": 349,
+  "fechaVenta": "2026-10-10",
+  "idCliente": 2,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e40"
+  },
+  "idVenta": 350,
+  "fechaVenta": "2026-10-09",
+  "idCliente": 9,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e41"
+  },
+  "idVenta": 351,
+  "fechaVenta": "2026-10-08",
+  "idCliente": 16,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e42"
+  },
+  "idVenta": 352,
+  "fechaVenta": "2026-10-07",
+  "idCliente": 23,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e43"
+  },
+  "idVenta": 353,
+  "fechaVenta": "2026-10-06",
+  "idCliente": 30,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e44"
+  },
+  "idVenta": 354,
+  "fechaVenta": "2026-10-05",
+  "idCliente": 37,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e45"
+  },
+  "idVenta": 355,
+  "fechaVenta": "2026-10-04",
+  "idCliente": 44,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e46"
+  },
+  "idVenta": 356,
+  "fechaVenta": "2026-10-03",
+  "idCliente": 51,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e47"
+  },
+  "idVenta": 357,
+  "fechaVenta": "2026-10-02",
+  "idCliente": 58,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e48"
+  },
+  "idVenta": 358,
+  "fechaVenta": "2026-10-01",
+  "idCliente": 65,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e49"
+  },
+  "idVenta": 359,
+  "fechaVenta": "2026-09-30",
+  "idCliente": 72,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4a"
+  },
+  "idVenta": 360,
+  "fechaVenta": "2026-09-29",
+  "idCliente": 79,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4b"
+  },
+  "idVenta": 361,
+  "fechaVenta": "2026-09-28",
+  "idCliente": 86,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4c"
+  },
+  "idVenta": 362,
+  "fechaVenta": "2026-09-27",
+  "idCliente": 93,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4d"
+  },
+  "idVenta": 363,
+  "fechaVenta": "2026-09-26",
+  "idCliente": 100,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4e"
+  },
+  "idVenta": 364,
+  "fechaVenta": "2026-09-25",
+  "idCliente": 7,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e4f"
+  },
+  "idVenta": 365,
+  "fechaVenta": "2026-09-24",
+  "idCliente": 14,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e50"
+  },
+  "idVenta": 366,
+  "fechaVenta": "2026-09-23",
+  "idCliente": 21,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e51"
+  },
+  "idVenta": 367,
+  "fechaVenta": "2026-09-22",
+  "idCliente": 28,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e52"
+  },
+  "idVenta": 368,
+  "fechaVenta": "2026-09-21",
+  "idCliente": 35,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e53"
+  },
+  "idVenta": 369,
+  "fechaVenta": "2026-09-20",
+  "idCliente": 42,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e54"
+  },
+  "idVenta": 370,
+  "fechaVenta": "2026-09-19",
+  "idCliente": 49,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e55"
+  },
+  "idVenta": 371,
+  "fechaVenta": "2026-09-18",
+  "idCliente": 56,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e56"
+  },
+  "idVenta": 372,
+  "fechaVenta": "2026-09-17",
+  "idCliente": 63,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e57"
+  },
+  "idVenta": 373,
+  "fechaVenta": "2026-09-16",
+  "idCliente": 70,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e58"
+  },
+  "idVenta": 374,
+  "fechaVenta": "2026-09-15",
+  "idCliente": 77,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e59"
+  },
+  "idVenta": 375,
+  "fechaVenta": "2026-09-14",
+  "idCliente": 84,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5a"
+  },
+  "idVenta": 376,
+  "fechaVenta": "2026-09-13",
+  "idCliente": 91,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5b"
+  },
+  "idVenta": 377,
+  "fechaVenta": "2026-09-12",
+  "idCliente": 98,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5c"
+  },
+  "idVenta": 378,
+  "fechaVenta": "2026-09-11",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5d"
+  },
+  "idVenta": 379,
+  "fechaVenta": "2026-09-10",
+  "idCliente": 12,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5e"
+  },
+  "idVenta": 380,
+  "fechaVenta": "2026-09-09",
+  "idCliente": 19,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e5f"
+  },
+  "idVenta": 381,
+  "fechaVenta": "2026-09-08",
+  "idCliente": 26,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e60"
+  },
+  "idVenta": 382,
+  "fechaVenta": "2026-09-07",
+  "idCliente": 33,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e61"
+  },
+  "idVenta": 383,
+  "fechaVenta": "2026-09-06",
+  "idCliente": 40,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e62"
+  },
+  "idVenta": 384,
+  "fechaVenta": "2026-09-05",
+  "idCliente": 47,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e63"
+  },
+  "idVenta": 385,
+  "fechaVenta": "2026-09-04",
+  "idCliente": 54,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e64"
+  },
+  "idVenta": 386,
+  "fechaVenta": "2026-09-03",
+  "idCliente": 61,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e65"
+  },
+  "idVenta": 387,
+  "fechaVenta": "2026-09-02",
+  "idCliente": 68,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e66"
+  },
+  "idVenta": 388,
+  "fechaVenta": "2026-09-01",
+  "idCliente": 75,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e67"
+  },
+  "idVenta": 389,
+  "fechaVenta": "2026-08-31",
+  "idCliente": 82,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e68"
+  },
+  "idVenta": 390,
+  "fechaVenta": "2026-08-30",
+  "idCliente": 89,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e69"
+  },
+  "idVenta": 391,
+  "fechaVenta": "2026-08-29",
+  "idCliente": 96,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6a"
+  },
+  "idVenta": 392,
+  "fechaVenta": "2026-08-28",
+  "idCliente": 3,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6b"
+  },
+  "idVenta": 393,
+  "fechaVenta": "2026-08-27",
+  "idCliente": 10,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6c"
+  },
+  "idVenta": 394,
+  "fechaVenta": "2026-08-26",
+  "idCliente": 17,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6d"
+  },
+  "idVenta": 395,
+  "fechaVenta": "2026-08-25",
+  "idCliente": 24,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6e"
+  },
+  "idVenta": 396,
+  "fechaVenta": "2026-08-24",
+  "idCliente": 31,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e6f"
+  },
+  "idVenta": 397,
+  "fechaVenta": "2026-08-23",
+  "idCliente": 38,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e70"
+  },
+  "idVenta": 398,
+  "fechaVenta": "2026-08-22",
+  "idCliente": 45,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e71"
+  },
+  "idVenta": 399,
+  "fechaVenta": "2026-08-21",
+  "idCliente": 52,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e72"
+  },
+  "idVenta": 400,
+  "fechaVenta": "2026-08-20",
+  "idCliente": 59,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e73"
+  },
+  "idVenta": 401,
+  "fechaVenta": "2026-08-19",
+  "idCliente": 66,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e74"
+  },
+  "idVenta": 402,
+  "fechaVenta": "2026-08-18",
+  "idCliente": 73,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e75"
+  },
+  "idVenta": 403,
+  "fechaVenta": "2026-08-17",
+  "idCliente": 80,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e76"
+  },
+  "idVenta": 404,
+  "fechaVenta": "2026-08-16",
+  "idCliente": 87,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e77"
+  },
+  "idVenta": 405,
+  "fechaVenta": "2026-08-15",
+  "idCliente": 94,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e78"
+  },
+  "idVenta": 406,
+  "fechaVenta": "2026-08-14",
+  "idCliente": 1,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e79"
+  },
+  "idVenta": 407,
+  "fechaVenta": "2026-08-13",
+  "idCliente": 8,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7a"
+  },
+  "idVenta": 408,
+  "fechaVenta": "2026-08-12",
+  "idCliente": 15,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7b"
+  },
+  "idVenta": 409,
+  "fechaVenta": "2026-08-11",
+  "idCliente": 22,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7c"
+  },
+  "idVenta": 410,
+  "fechaVenta": "2026-08-10",
+  "idCliente": 29,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7d"
+  },
+  "idVenta": 411,
+  "fechaVenta": "2026-08-09",
+  "idCliente": 36,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7e"
+  },
+  "idVenta": 412,
+  "fechaVenta": "2026-08-08",
+  "idCliente": 43,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e7f"
+  },
+  "idVenta": 413,
+  "fechaVenta": "2026-08-07",
+  "idCliente": 50,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e80"
+  },
+  "idVenta": 414,
+  "fechaVenta": "2026-08-06",
+  "idCliente": 57,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e81"
+  },
+  "idVenta": 415,
+  "fechaVenta": "2026-08-05",
+  "idCliente": 64,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e82"
+  },
+  "idVenta": 416,
+  "fechaVenta": "2026-08-04",
+  "idCliente": 71,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e83"
+  },
+  "idVenta": 417,
+  "fechaVenta": "2026-08-03",
+  "idCliente": 78,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e84"
+  },
+  "idVenta": 418,
+  "fechaVenta": "2026-08-02",
+  "idCliente": 85,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e85"
+  },
+  "idVenta": 419,
+  "fechaVenta": "2026-08-01",
+  "idCliente": 92,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e86"
+  },
+  "idVenta": 420,
+  "fechaVenta": "2026-07-31",
+  "idCliente": 99,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e87"
+  },
+  "idVenta": 421,
+  "fechaVenta": "2026-07-30",
+  "idCliente": 6,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e88"
+  },
+  "idVenta": 422,
+  "fechaVenta": "2026-07-29",
+  "idCliente": 13,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e89"
+  },
+  "idVenta": 423,
+  "fechaVenta": "2026-07-28",
+  "idCliente": 20,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8a"
+  },
+  "idVenta": 424,
+  "fechaVenta": "2026-07-27",
+  "idCliente": 27,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8b"
+  },
+  "idVenta": 425,
+  "fechaVenta": "2026-07-26",
+  "idCliente": 34,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8c"
+  },
+  "idVenta": 426,
+  "fechaVenta": "2026-07-25",
+  "idCliente": 41,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8d"
+  },
+  "idVenta": 427,
+  "fechaVenta": "2026-07-24",
+  "idCliente": 48,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8e"
+  },
+  "idVenta": 428,
+  "fechaVenta": "2026-07-23",
+  "idCliente": 55,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e8f"
+  },
+  "idVenta": 429,
+  "fechaVenta": "2026-07-22",
+  "idCliente": 62,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e90"
+  },
+  "idVenta": 430,
+  "fechaVenta": "2026-07-21",
+  "idCliente": 69,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e91"
+  },
+  "idVenta": 431,
+  "fechaVenta": "2026-07-20",
+  "idCliente": 76,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e92"
+  },
+  "idVenta": 432,
+  "fechaVenta": "2026-07-19",
+  "idCliente": 83,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e93"
+  },
+  "idVenta": 433,
+  "fechaVenta": "2026-07-18",
+  "idCliente": 90,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e94"
+  },
+  "idVenta": 434,
+  "fechaVenta": "2026-07-17",
+  "idCliente": 97,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e95"
+  },
+  "idVenta": 435,
+  "fechaVenta": "2026-07-16",
+  "idCliente": 4,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e96"
+  },
+  "idVenta": 436,
+  "fechaVenta": "2026-07-15",
+  "idCliente": 11,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e97"
+  },
+  "idVenta": 437,
+  "fechaVenta": "2026-07-14",
+  "idCliente": 18,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e98"
+  },
+  "idVenta": 438,
+  "fechaVenta": "2026-07-13",
+  "idCliente": 25,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e99"
+  },
+  "idVenta": 439,
+  "fechaVenta": "2026-07-12",
+  "idCliente": 32,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9a"
+  },
+  "idVenta": 440,
+  "fechaVenta": "2026-07-11",
+  "idCliente": 39,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9b"
+  },
+  "idVenta": 441,
+  "fechaVenta": "2026-07-10",
+  "idCliente": 46,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9c"
+  },
+  "idVenta": 442,
+  "fechaVenta": "2026-07-09",
+  "idCliente": 53,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9d"
+  },
+  "idVenta": 443,
+  "fechaVenta": "2026-07-08",
+  "idCliente": 60,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9e"
+  },
+  "idVenta": 444,
+  "fechaVenta": "2026-07-07",
+  "idCliente": 67,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2e9f"
+  },
+  "idVenta": 445,
+  "fechaVenta": "2026-07-06",
+  "idCliente": 74,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea0"
+  },
+  "idVenta": 446,
+  "fechaVenta": "2026-07-05",
+  "idCliente": 81,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea1"
+  },
+  "idVenta": 447,
+  "fechaVenta": "2026-07-04",
+  "idCliente": 88,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea2"
+  },
+  "idVenta": 448,
+  "fechaVenta": "2026-07-03",
+  "idCliente": 95,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea3"
+  },
+  "idVenta": 449,
+  "fechaVenta": "2026-07-02",
+  "idCliente": 2,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea4"
+  },
+  "idVenta": 450,
+  "fechaVenta": "2026-07-01",
+  "idCliente": 9,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea5"
+  },
+  "idVenta": 451,
+  "fechaVenta": "2026-06-30",
+  "idCliente": 16,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea6"
+  },
+  "idVenta": 452,
+  "fechaVenta": "2026-06-29",
+  "idCliente": 23,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea7"
+  },
+  "idVenta": 453,
+  "fechaVenta": "2026-06-28",
+  "idCliente": 30,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea8"
+  },
+  "idVenta": 454,
+  "fechaVenta": "2026-06-27",
+  "idCliente": 37,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ea9"
+  },
+  "idVenta": 455,
+  "fechaVenta": "2026-06-26",
+  "idCliente": 44,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eaa"
+  },
+  "idVenta": 456,
+  "fechaVenta": "2026-06-25",
+  "idCliente": 51,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eab"
+  },
+  "idVenta": 457,
+  "fechaVenta": "2026-06-24",
+  "idCliente": 58,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eac"
+  },
+  "idVenta": 458,
+  "fechaVenta": "2026-06-23",
+  "idCliente": 65,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ead"
+  },
+  "idVenta": 459,
+  "fechaVenta": "2026-06-22",
+  "idCliente": 72,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eae"
+  },
+  "idVenta": 460,
+  "fechaVenta": "2026-06-21",
+  "idCliente": 79,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eaf"
+  },
+  "idVenta": 461,
+  "fechaVenta": "2026-06-20",
+  "idCliente": 86,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb0"
+  },
+  "idVenta": 462,
+  "fechaVenta": "2026-06-19",
+  "idCliente": 93,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb1"
+  },
+  "idVenta": 463,
+  "fechaVenta": "2026-06-18",
+  "idCliente": 100,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb2"
+  },
+  "idVenta": 464,
+  "fechaVenta": "2026-06-17",
+  "idCliente": 7,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb3"
+  },
+  "idVenta": 465,
+  "fechaVenta": "2026-06-16",
+  "idCliente": 14,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb4"
+  },
+  "idVenta": 466,
+  "fechaVenta": "2026-06-15",
+  "idCliente": 21,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb5"
+  },
+  "idVenta": 467,
+  "fechaVenta": "2026-06-14",
+  "idCliente": 28,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb6"
+  },
+  "idVenta": 468,
+  "fechaVenta": "2026-06-13",
+  "idCliente": 35,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb7"
+  },
+  "idVenta": 469,
+  "fechaVenta": "2026-06-12",
+  "idCliente": 42,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb8"
+  },
+  "idVenta": 470,
+  "fechaVenta": "2026-06-11",
+  "idCliente": 49,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eb9"
+  },
+  "idVenta": 471,
+  "fechaVenta": "2026-06-10",
+  "idCliente": 56,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eba"
+  },
+  "idVenta": 472,
+  "fechaVenta": "2026-06-09",
+  "idCliente": 63,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ebb"
+  },
+  "idVenta": 473,
+  "fechaVenta": "2026-06-08",
+  "idCliente": 70,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ebc"
+  },
+  "idVenta": 474,
+  "fechaVenta": "2026-06-07",
+  "idCliente": 77,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ebd"
+  },
+  "idVenta": 475,
+  "fechaVenta": "2026-06-06",
+  "idCliente": 84,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ebe"
+  },
+  "idVenta": 476,
+  "fechaVenta": "2026-06-05",
+  "idCliente": 91,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ebf"
+  },
+  "idVenta": 477,
+  "fechaVenta": "2026-06-04",
+  "idCliente": 98,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec0"
+  },
+  "idVenta": 478,
+  "fechaVenta": "2026-06-03",
+  "idCliente": 5,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec1"
+  },
+  "idVenta": 479,
+  "fechaVenta": "2026-06-02",
+  "idCliente": 12,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec2"
+  },
+  "idVenta": 480,
+  "fechaVenta": "2026-06-01",
+  "idCliente": 19,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec3"
+  },
+  "idVenta": 481,
+  "fechaVenta": "2026-05-31",
+  "idCliente": 26,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec4"
+  },
+  "idVenta": 482,
+  "fechaVenta": "2026-05-30",
+  "idCliente": 33,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec5"
+  },
+  "idVenta": 483,
+  "fechaVenta": "2026-05-29",
+  "idCliente": 40,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec6"
+  },
+  "idVenta": 484,
+  "fechaVenta": "2026-05-28",
+  "idCliente": 47,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec7"
+  },
+  "idVenta": 485,
+  "fechaVenta": "2026-05-27",
+  "idCliente": 54,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec8"
+  },
+  "idVenta": 486,
+  "fechaVenta": "2026-05-26",
+  "idCliente": 61,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ec9"
+  },
+  "idVenta": 487,
+  "fechaVenta": "2026-05-25",
+  "idCliente": 68,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2eca"
+  },
+  "idVenta": 488,
+  "fechaVenta": "2026-05-24",
+  "idCliente": 75,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ecb"
+  },
+  "idVenta": 489,
+  "fechaVenta": "2026-05-23",
+  "idCliente": 82,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ecc"
+  },
+  "idVenta": 490,
+  "fechaVenta": "2026-05-22",
+  "idCliente": 89,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ecd"
+  },
+  "idVenta": 491,
+  "fechaVenta": "2026-05-21",
+  "idCliente": 96,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ece"
+  },
+  "idVenta": 492,
+  "fechaVenta": "2026-05-20",
+  "idCliente": 3,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ecf"
+  },
+  "idVenta": 493,
+  "fechaVenta": "2026-05-19",
+  "idCliente": 10,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed0"
+  },
+  "idVenta": 494,
+  "fechaVenta": "2026-05-18",
+  "idCliente": 17,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed1"
+  },
+  "idVenta": 495,
+  "fechaVenta": "2026-05-17",
+  "idCliente": 24,
+  "idSucursal": 3
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed2"
+  },
+  "idVenta": 496,
+  "fechaVenta": "2026-05-16",
+  "idCliente": 31,
+  "idSucursal": 1
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed3"
+  },
+  "idVenta": 497,
+  "fechaVenta": "2026-05-15",
+  "idCliente": 38,
+  "idSucursal": 4
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed4"
+  },
+  "idVenta": 498,
+  "fechaVenta": "2026-05-14",
+  "idCliente": 45,
+  "idSucursal": 2
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed5"
+  },
+  "idVenta": 499,
+  "fechaVenta": "2026-05-13",
+  "idCliente": 52,
+  "idSucursal": 5
+},
+{
+  "_id": {
+    "$oid": "6b0ddf0fab04c6e9260c2ed6"
+  },
+  "idVenta": 500,
+  "fechaVenta": "2026-05-12",
+  "idCliente": 59,
+  "idSucursal": 3
+}]
